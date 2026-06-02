@@ -1,0 +1,55 @@
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 0.5px solid rgba(255, 255, 255, 0.13);
+  border-radius: 16px;
+  padding: 20px 12px;
+  text-align: center;
+  cursor: default;
+  transition: background 0.2s, transform 0.2s;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.card:hover {
+  background: rgba(255, 255, 255, 0.10);
+  transform: translateY(-3px);
+}
+
+.today {
+  border-color: rgba(244, 169, 59, 0.45);
+  background: rgba(244, 169, 59, 0.08);
+}
+
+.dayName {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: rgba(240, 244, 255, 0.55);
+  margin-bottom: 14px;
+}
+
+.glyph {
+  font-size: 32px;
+  margin-bottom: 14px;
+  line-height: 1;
+}
+
+.tempHi {
+  font-family: 'DM Serif Display', serif;
+  font-size: 24px;
+  color: #f0f4ff;
+}
+
+.tempLo {
+  font-size: 13px;
+  color: rgba(240, 244, 255, 0.55);
+  margin-top: 2px;
+  min-height: 18px;
+}
+
+.cond {
+  font-size: 11px;
+  color: rgba(240, 244, 255, 0.55);
+  margin-top: 8px;
+  font-weight: 300;
+}

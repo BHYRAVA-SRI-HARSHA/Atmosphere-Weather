@@ -1,0 +1,84 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 36px 20px;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(11, 26, 53, 0.6);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.brandName {
+  font-family: 'DM Serif Display', serif;
+  font-size: 28px;
+  letter-spacing: -0.5px;
+  color: #f0f4ff;
+}
+
+.brandSub {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: rgba(240, 244, 255, 0.55);
+}
+
+.searchWrap {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: rgba(255, 255, 255, 0.07);
+  border: 0.5px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50px;
+  padding: 6px 16px 6px 20px;
+  width: 260px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.searchWrap:focus-within {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.searchIcon {
+  color: rgba(240, 244, 255, 0.55);
+  font-size: 15px;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  background: none;
+  border: none;
+  outline: none;
+  color: #f0f4ff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  width: 100%;
+}
+
+.searchInput::placeholder {
+  color: rgba(240, 244, 255, 0.55);
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 16px 18px;
+  }
+  .searchWrap {
+    width: 180px;
+  }
+  .brandName {
+    font-size: 22px;
+  }
+}
